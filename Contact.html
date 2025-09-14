@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact · Tugas Mandiri 2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Beranda">
+        <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden> <defs><linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#6dd3ff"/><stop offset="1" stop-color="#7b61ff"/></linearGradient></defs><circle cx="50" cy="50" r="45" fill="url(#g3)"/><text x="50" y="58" font-size="40" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif">S</text></svg>
+        <span class="brand-name">TugasWeb</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Buka menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="main-nav" role="navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-contact">
+    <section class="contact-grid">
+      <div class="card contact-card">
+        <h1>Hubungi Saya</h1>
+        <p class="muted">Isi form di bawah (demo) atau gunakan kontak langsung.</p>
+
+        <form onsubmit="alert('Form demo — tidak mengirim'); return false;">
+          <label class="field">
+            <span>Nama</span>
+            <input type="text" name="name" placeholder="Nama lengkap" required>
+          </label>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="email@domain.com" required>
+          </label>
+
+          <label class="field">
+            <span>Pesan</span>
+            <textarea name="message" rows="5" placeholder="Tulis pesan..." required></textarea>
+          </label>
+
+          <div style="display:flex;gap:10px;">
+            <button class="btn primary" type="submit">Kirim (Demo)</button>
+            <a class="btn ghost" href="mailto:emailanda@domain.com">Email Langsung</a>
+          </div>
+        </form>
+      </div>
+
+      <aside class="card contact-info">
+        <h3>Informasi Kontak</h3>
+        <p>Email: <a href="mailto:emailanda@domain.com">emailanda@domain.com</a></p>
+        <p>Telepon: 08xx-xxxx-xxxx</p>
+        <p>Instagram: <a href="#">@username</a></p>
+        <hr>
+        <h4>Petunjuk video</h4>
+        <ol>
+          <li>Sebutkan nama, NIM, dan mata kuliah</li>
+          <li>Tunjukkan Home → About → Contact</li>
+          <li>Jelaskan tiap halaman singkat (20–30 detik tiap halaman)</li>
+        </ol>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Universitas — Program Studi Sistem Informasi • Tugas Mandiri 2</p>
+    </div>
+  </footer>
+
+  <script>
+    const btn3 = document.querySelector('.nav-toggle');
+    const nav3 = document.querySelector('.main-nav');
+    btn3.addEventListener('click', () => {
+      const expanded = btn3.getAttribute('aria-expanded') === 'true';
+      btn3.setAttribute('aria-expanded', String(!expanded));
+      nav3.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

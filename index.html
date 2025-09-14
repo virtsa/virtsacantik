@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home · Tugas Mandiri 2</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Beranda">
+        <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden>
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6dd3ff"/><stop offset="1" stop-color="#7b61ff"/></linearGradient></defs>
+          <circle cx="50" cy="50" r="45" fill="url(#g)"/>
+          <text x="50" y="58" font-size="40" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif">S</text>
+        </svg>
+        <span class="brand-name">TugasWeb</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Buka menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="main-nav" role="navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Selamat Datang Di Website saya</h1>
+          <p class="lead">Contoh website statis 3 halaman (Home, About, Contact) dengan tampilan menarik. Cocok untuk direkam saat presentasi tugas.</p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="about.html">Tentang Saya</a>
+            <a class="btn ghost" href="contact.html">Hubungi</a>
+          </div>
+
+        <div class="hero-right">
+          <!-- card mockup -->
+          <div class="profile-card">
+            <svg class="blob" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#7b61ff"/><stop offset="1" stop-color="#6dd3ff"/></linearGradient></defs>
+              <path fill="url(#bg)" d="M45.2,-57.3C57.3,-46.9,65.5,-33.1,67.3,-18.8C69.1,-4.5,64.5,9.5,57.6,22.4C50.7,35.4,41.6,47.2,29.1,55.3C16.7,63.5,0.9,68,-12.9,65.5C-26.6,63,-39.3,53.6,-51.1,41.8C-62.9,30.1,-73.6,15,-73.2,0.4C-72.7,-14.3,-61.1,-28.6,-49.1,-39.6C-37.1,-50.6,-24.6,-58.4,-10.3,-64.6C4,-70.9,20.1,-75.1,45.2,-57.3Z" transform="translate(100 100)" />
+            </svg>
+
+            <div class="card-content">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><rect width='100%25' height='100%25' rx='18' fill='%23ffffff' /><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%237b61ff' font-size='24' font-family='Inter, Arial'>IMG</text></svg>" alt="Foto profil (placeholder)">
+              <h3>Nama Anda</h3>
+              <p class="muted">Mahasiswa — Sistem Informasi</p>
+              <div class="meta">
+                <span>NIM: 2023xxxxx</span>
+                <span>Matkul: Pemrograman Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M12 2l3 6 6 .5-4.5 4 1 6-5.5-3-5.5 3 1-6L3 8.5 9 8z"/></svg>
+        <h4>Desain Modern</h4>
+        <p>Gradient, rounded card, dan tipografi rapi membuat website kelihatan profesional.</p>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5h-2v6l5 3 .5-1.2L13 12V7z"/></svg>
+        <h4>Responsif</h4>
+        <p>Tampilan menyesuaikan ukuran layar: desktop, tablet, dan ponsel.</p>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M3 6h18v2H3V6zm0 5h12v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+        <h4>Mudah Dipresentasikan</h4>
+        <p>Menu navigasi jelas & animasi halus untuk menunjang perekaman video presentasi.</p>
+      </article>
+    </section>
+
+    <section class="preview container">
+      <h3>Contoh isi halaman</h3>
+      <div class="preview-grid">
+        <div class="card small">
+          <h4>Home</h4>
+          <p>Ringkasan tugas, tombol ke About & Contact, dan preview profil.</p>
+        </div>
+        <div class="card small">
+          <h4>About</h4>
+          <p>Informasi diri, tujuan pembuatan website, dan teknologi yang dipakai.</p>
+        </div>
+        <div class="card small">
+          <h4>Contact</h4>
+          <p>Form kontak demo & informasi kontak (email / no.hp).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Universitas — Program Studi Sistem Informasi • Tugas Mandiri 2</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">@username</a>
+        <a href="#" aria-label="Email">emailanda@domain.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle (small, self-contained)
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+
+    // Add small active-route detection (highlight current link)
+    document.querySelectorAll('.main-nav a').forEach(a => {
+      if (a.href === location.href || a.href === location.pathname.split('/').pop()) {
+        a.classList.add('active');
+      }
+    });
+  </script>
+</body>
+</html>
